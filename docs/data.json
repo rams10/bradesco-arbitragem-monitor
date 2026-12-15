@@ -423,6 +423,16 @@
       "quote_time3": "2026-12-14T21:00:00.000Z",
       "quote_time4": "2026-12-14T21:00:00.000Z",
       "quote_stale": true
+    },
+    {
+      "captured_at": "2026-12-15T12:33:21.346744-03:00",
+      "bbdc3": 12.47,
+      "bbdc4": 13.7,
+      "ratio": 1.098636728147554,
+      "ratio_label": "BBDC4 / BBDC3",
+      "quote_time3": "2026-12-15T15:31:30.000Z",
+      "quote_time4": "2026-12-15T15:32:30.000Z",
+      "quote_stale": false
     }
   ],
   "sapr_history": [
@@ -833,6 +843,16 @@
       "quote_time3": "2026-12-14T21:00:00.000Z",
       "quote_time4": "2026-12-14T21:00:00.000Z",
       "quote_stale": true
+    },
+    {
+      "captured_at": "2026-12-15T12:33:21.346744-03:00",
+      "sapr3": 7.63,
+      "sapr4": 6.6,
+      "ratio": 0.8650065530799476,
+      "ratio_label": "SAPR4 / SAPR3",
+      "quote_time3": "2026-12-15T15:31:30.000Z",
+      "quote_time4": "2026-12-15T15:31:30.000Z",
+      "quote_stale": false
     }
   ],
   "klbn_history": [
@@ -1334,6 +1354,16 @@
       "quote_time3": "2026-12-14T21:00:00.000Z",
       "quote_time4": "2026-12-14T21:00:00.000Z",
       "quote_stale": true
+    },
+    {
+      "captured_at": "2026-12-15T12:33:21.346744-03:00",
+      "klbn3": 2.8,
+      "klbn4": 2.77,
+      "ratio": 1.0108303249097472,
+      "ratio_label": "KLBN3 / KLBN4",
+      "quote_time3": "2026-12-15T15:30:30.000Z",
+      "quote_time4": "2026-12-15T15:31:30.000Z",
+      "quote_stale": false
     }
   ],
   "last_signal": null,
@@ -1341,22 +1371,22 @@
   "klbn_last_signal": null,
   "pair_status": {
     "bbdc": {
-      "status": "stale",
-      "checked_at": "2026-12-15T08:11:23.408532-03:00",
-      "ratio": 1.0914194065757818,
-      "message": "Fotografia tardia do último preço; alertas suspensos."
+      "status": "ok",
+      "checked_at": "2026-12-15T12:33:21.346744-03:00",
+      "ratio": 1.098636728147554,
+      "message": ""
     },
     "sapr": {
-      "status": "stale",
-      "checked_at": "2026-12-15T08:11:23.408532-03:00",
-      "ratio": 0.8607427055702918,
-      "message": "Fotografia tardia do último preço; alertas suspensos."
+      "status": "ok",
+      "checked_at": "2026-12-15T12:33:21.346744-03:00",
+      "ratio": 0.8650065530799476,
+      "message": ""
     },
     "klbn": {
-      "status": "stale",
-      "checked_at": "2026-12-15T08:11:23.408532-03:00",
-      "ratio": 1.0072727272727273,
-      "message": "Fotografia tardia do último preço; alertas suspensos."
+      "status": "ok",
+      "checked_at": "2026-12-15T12:33:21.346744-03:00",
+      "ratio": 1.0108303249097472,
+      "message": ""
     }
   }
 }
