@@ -583,6 +583,16 @@
       "quote_time3": "2026-12-21T21:00:00.000Z",
       "quote_time4": "2026-12-21T21:00:00.000Z",
       "quote_stale": false
+    },
+    {
+      "captured_at": "2026-12-21T18:56:42.372101-03:00",
+      "bbdc3": 13.06,
+      "bbdc4": 14.2,
+      "ratio": 1.0872894333843797,
+      "ratio_label": "BBDC4 / BBDC3",
+      "quote_time3": "2026-12-21T21:00:00.000Z",
+      "quote_time4": "2026-12-21T21:00:00.000Z",
+      "quote_stale": false
     }
   ],
   "sapr_history": [
@@ -1146,6 +1156,16 @@
     },
     {
       "captured_at": "2026-12-21T18:46:43.045811-03:00",
+      "sapr3": 7.86,
+      "sapr4": 6.64,
+      "ratio": 0.8447837150127225,
+      "ratio_label": "SAPR4 / SAPR3",
+      "quote_time3": "2026-12-21T21:00:00.000Z",
+      "quote_time4": "2026-12-21T21:00:00.000Z",
+      "quote_stale": false
+    },
+    {
+      "captured_at": "2026-12-21T18:56:42.372101-03:00",
       "sapr3": 7.86,
       "sapr4": 6.64,
       "ratio": 0.8447837150127225,
@@ -1814,6 +1834,16 @@
       "quote_time3": "2026-12-21T21:00:00.000Z",
       "quote_time4": "2026-12-21T21:00:00.000Z",
       "quote_stale": false
+    },
+    {
+      "captured_at": "2026-12-21T18:56:42.372101-03:00",
+      "klbn3": 2.79,
+      "klbn4": 2.78,
+      "ratio": 1.0035971223021583,
+      "ratio_label": "KLBN3 / KLBN4",
+      "quote_time3": "2026-12-21T21:00:00.000Z",
+      "quote_time4": "2026-12-21T21:00:00.000Z",
+      "quote_stale": false
     }
   ],
   "last_signal": null,
@@ -1822,19 +1852,19 @@
   "pair_status": {
     "bbdc": {
       "status": "ok",
-      "checked_at": "2026-12-21T18:46:43.045811-03:00",
+      "checked_at": "2026-12-21T18:56:42.372101-03:00",
       "ratio": 1.0872894333843797,
       "message": ""
     },
     "sapr": {
       "status": "ok",
-      "checked_at": "2026-12-21T18:46:43.045811-03:00",
+      "checked_at": "2026-12-21T18:56:42.372101-03:00",
       "ratio": 0.8447837150127225,
       "message": ""
     },
     "klbn": {
       "status": "ok",
-      "checked_at": "2026-12-21T18:46:43.045811-03:00",
+      "checked_at": "2026-12-21T18:56:42.372101-03:00",
       "ratio": 1.0035971223021583,
       "message": ""
     }
