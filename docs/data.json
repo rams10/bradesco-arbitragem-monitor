@@ -613,6 +613,16 @@
       "quote_time3": "2026-12-22T19:56:30.000Z",
       "quote_time4": "2026-12-22T19:56:30.000Z",
       "quote_stale": false
+    },
+    {
+      "captured_at": "2026-12-22T17:13:30.858118-03:00",
+      "bbdc3": 12.95,
+      "bbdc4": 14.06,
+      "ratio": 1.0857142857142859,
+      "ratio_label": "BBDC4 / BBDC3",
+      "quote_time3": "2026-12-22T20:12:30.000Z",
+      "quote_time4": "2026-12-22T20:11:30.000Z",
+      "quote_stale": false
     }
   ],
   "sapr_history": [
@@ -1212,6 +1222,16 @@
       "ratio_label": "SAPR4 / SAPR3",
       "quote_time3": "2026-12-22T19:58:30.000Z",
       "quote_time4": "2026-12-22T19:58:30.000Z",
+      "quote_stale": false
+    },
+    {
+      "captured_at": "2026-12-22T17:13:30.858118-03:00",
+      "sapr3": 7.8,
+      "sapr4": 6.64,
+      "ratio": 0.8512820512820513,
+      "ratio_label": "SAPR4 / SAPR3",
+      "quote_time3": "2026-12-22T20:13:30.000Z",
+      "quote_time4": "2026-12-22T20:12:30.000Z",
       "quote_stale": false
     }
   ],
@@ -1904,6 +1924,16 @@
       "quote_time3": "2026-12-22T19:58:30.000Z",
       "quote_time4": "2026-12-22T19:57:30.000Z",
       "quote_stale": false
+    },
+    {
+      "captured_at": "2026-12-22T17:13:30.858118-03:00",
+      "klbn3": 2.75,
+      "klbn4": 2.72,
+      "ratio": 1.0110294117647058,
+      "ratio_label": "KLBN3 / KLBN4",
+      "quote_time3": "2026-12-22T20:13:30.000Z",
+      "quote_time4": "2026-12-22T20:12:30.000Z",
+      "quote_stale": false
     }
   ],
   "last_signal": null,
@@ -1912,20 +1942,20 @@
   "pair_status": {
     "bbdc": {
       "status": "ok",
-      "checked_at": "2026-12-22T16:58:33.373966-03:00",
-      "ratio": 1.08584686774942,
+      "checked_at": "2026-12-22T17:13:30.858118-03:00",
+      "ratio": 1.0857142857142859,
       "message": ""
     },
     "sapr": {
       "status": "ok",
-      "checked_at": "2026-12-22T16:58:33.373966-03:00",
-      "ratio": 0.852185089974293,
+      "checked_at": "2026-12-22T17:13:30.858118-03:00",
+      "ratio": 0.8512820512820513,
       "message": ""
     },
     "klbn": {
       "status": "ok",
-      "checked_at": "2026-12-22T16:58:33.373966-03:00",
-      "ratio": 1.0036630036630036,
+      "checked_at": "2026-12-22T17:13:30.858118-03:00",
+      "ratio": 1.0110294117647058,
       "message": ""
     }
   }
