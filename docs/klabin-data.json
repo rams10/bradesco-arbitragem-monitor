@@ -1,6 +1,6 @@
 {
   "source": "brapi.dev",
-  "updated_at": "2026-12-26T01:34:52Z",
+  "updated_at": "2027-01-02T02:09:40Z",
   "frequency": "weekly",
   "weekly_method": "last available trading close in each ISO week",
   "initial_history_limit": "3 months on the free brapi plan; the stored weekly series accumulates over time",
@@ -167,12 +167,21 @@
       "spread_pct": 0.0,
       "klbn3_date": "2026-12-23",
       "klbn4_date": "2026-12-23"
+    },
+    {
+      "week": "2026-W53",
+      "date": "2026-12-30",
+      "klbn3": 2.83,
+      "klbn4": 2.83,
+      "spread_pct": 0.0,
+      "klbn3_date": "2026-12-30",
+      "klbn4_date": "2026-12-30"
     }
   ],
   "last_run": {
     "weeks_received": 13,
-    "total_weeks": 18,
-    "latest_week": "2026-W52",
-    "latest_date": "2026-12-23"
+    "total_weeks": 19,
+    "latest_week": "2026-W53",
+    "latest_date": "2026-12-30"
   }
 }
